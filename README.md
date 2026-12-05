@@ -37,9 +37,3 @@ I'm a software developer studying ICT Programming at Bahrain Polytechnic and ful
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mo7dM&theme=tokyonight" alt="Most used languages" />
 </p>
-
-## 💭 Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" />
-</p>
